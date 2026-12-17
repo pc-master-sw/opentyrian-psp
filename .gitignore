@@ -1,0 +1,7 @@
+/native/out/
+/build/
+*.PBP
+*.elf
+*.prx
+*.o
+__pycache__/

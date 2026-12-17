@@ -1,0 +1,12 @@
+{
+  "opentyrian": {
+    "url": "https://github.com/opentyrian/opentyrian.git",
+    "commit": "624e2f242e66c0adec605acb9f9644664b1ea31e",
+    "use": "first source port; GPL-2.0-or-later with component notices"
+  },
+  "opentyrian2000": {
+    "url": "https://github.com/andyvand/opentyrian2000.git",
+    "commit": "a6758c7814bcaea3504cd738017ce058a938f5d2",
+    "use": "OpenTyrian2000 PSP startup fix; GPL-2.0-or-later with component notices"
+  }
+}
